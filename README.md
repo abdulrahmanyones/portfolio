@@ -1,6 +1,6 @@
 # 👨‍💻 About Me | Abdullahrahman Ashraf
 
-I am a highly motivated Level 2 Cybersecurity & Computer Science student at King Salman International University (KSIU). With a deep passion for protective technologies, robust back-end architecture, and low-level computing, I specialize in building secure full-stack web applications and diagnosing system vulnerabilities before they can be exploited. 
+I am a highly motivated Level 3  Computer Science student at King Salman International University (KSIU). With a deep passion for protective technologies, robust back-end architecture, and low-level computing, I specialize in building secure full-stack web applications and diagnosing system vulnerabilities before they can be exploited. 
 
 My approach merges agile software engineering with a rigorous security-first mindset. I thrive in configuring customized Linux environments (specifically Kali Linux via VMware/WSL) for penetration testing, automating continuous integration pipelines, and writing optimized backend systems. I am actively seeking an impactful internship where I can break things professionally and build them back securely.
 
